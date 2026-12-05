@@ -19,14 +19,23 @@ const ProjectCard = ({ project, variant = "portfolio", className, imageWrapClass
   const src = projectThumbnail(project);
   const showCaseStudy = caseStudiesLive && !!project.hasPage;
 
+  const cardClass = "group block w-full text-left text-ink transition-colors hover:text-brand-text";
+  // Cards with a pageUrl open that page; the rest play their video in the lightbox.
+  const cardAction = (children: React.ReactNode) =>
+    project.pageUrl ? (
+      <Link to={project.pageUrl} onClick={() => window.scrollTo(0, 0)} aria-label={project.title} className={cardClass}>
+        {children}
+      </Link>
+    ) : (
+      <button type="button" onClick={() => onPlay(project)} aria-label={`Play ${project.title}`} className={cardClass}>
+        {children}
+      </button>
+    );
+
   return (
     <div className={className}>
-      <button
-        type="button"
-        onClick={() => onPlay(project)}
-        aria-label={`Play ${project.title}`}
-        className="group block w-full text-left text-ink transition-colors hover:text-brand-text"
-      >
+      {cardAction(
+        <>
         <div className={cn("overflow-hidden rounded-md", imageWrapClassName)}>
           {project.image || src ? (
             <Picture
@@ -59,7 +68,8 @@ const ProjectCard = ({ project, variant = "portfolio", className, imageWrapClass
         >
           {home ? project.homeDescription ?? project.description : project.description}
         </div>
-      </button>
+        </>,
+      )}
 
       {(!home || showCaseStudy) && (
         <div className={cn("flex items-center gap-4 text-xs uppercase tracking-[0.12em]", home ? "mt-2" : "mt-3.5")}>

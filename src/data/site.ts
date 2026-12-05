@@ -52,6 +52,8 @@ export interface Project {
   // Portrait (9:16) video: tall card and a tall player.
   vertical?: boolean;
   externalUrl?: string;
+  // A page on this site to open from the card (e.g. "/content") instead of playing a video.
+  pageUrl?: string;
   // Projects with a detail page at /portfolio/:slug. Others open in the lightbox.
   hasPage?: boolean;
   // Kept in this file but left off the site (e.g. while its video isn't ready). Remove the flag to show it.
@@ -72,6 +74,16 @@ export interface Project {
 }
 
 const allProjects: Project[] = [
+  {
+    slug: "social-media-content",
+    image: "social-media-content-vitality-maestro",
+    title: "Social Media Content",
+    category: "Brand Film",
+    format: "Monthly plans",
+    description: "Polished short-form vertical videos for brands, made monthly. See recent samples and plans.",
+    alt: "Three stills of Michael from Vitality Maestro: drinking celery juice, slicing papaya, and opening a coffee maker",
+    pageUrl: "/content",
+  },
   {
     slug: "brighter-start-yes-on-1a",
     image: "brighter-start-yes-on-1a",

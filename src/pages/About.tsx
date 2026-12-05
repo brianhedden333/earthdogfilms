@@ -5,6 +5,8 @@ import SEO from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LogoGrid from "@/components/LogoGrid";
 import CTABand from "@/components/CTABand";
+import { Link } from "react-router-dom";
+import PortfolioCarousel from "@/components/PortfolioCarousel";
 import { processSteps } from "@/data/site";
 
 const eyebrow = "text-[13px] uppercase tracking-[0.12em] text-brand-text";
@@ -54,6 +56,31 @@ const About = () => (
           </p>
           </Reveal>
         </div>
+      </section>
+
+      <section
+        aria-labelledby="work-heading"
+        className="grid grid-cols-[minmax(0,1fr)] items-center gap-12 border-t border-line px-[6vw] py-[88px] min-[761px]:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] min-[761px]:gap-16 min-[761px]:py-[120px]"
+      >
+        <Reveal>
+          <div className={`mb-4 ${eyebrow}`}>Our work</div>
+          <h2 id="work-heading" className="m-0 font-display text-[clamp(44px,12vw,64px)] font-normal leading-none">
+            See what we’ve made.
+          </h2>
+          <p className="m-0 mt-7 max-w-[480px] text-lg leading-[1.7] text-ink-2">
+            Campaign spots, brand films, documentaries and music videos. Browse the full portfolio and watch the work.
+          </p>
+          <Link
+            to="/portfolio"
+            onClick={() => window.scrollTo(0, 0)}
+            className="mt-8 inline-flex min-h-[48px] items-center justify-center rounded-full bg-brand px-8 py-4 text-base font-medium text-white transition-colors hover:bg-brand-text"
+          >
+            View the portfolio →
+          </Link>
+        </Reveal>
+        <Reveal delay={150}>
+          <PortfolioCarousel />
+        </Reveal>
       </section>
 
       <section className="grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] items-center gap-12 bg-paper-2 px-[6vw] py-[88px] min-[761px]:gap-16 min-[761px]:py-[120px]">

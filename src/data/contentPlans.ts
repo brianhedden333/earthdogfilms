@@ -28,24 +28,22 @@ export const plans: Plan[] = [
   {
     id: "starter",
     name: "Starter",
-    monthly: 1000,
+    monthly: 999,
     features: [
       "Half-day shoot",
-      "4 vertical videos (15–30s)",
-      "Each delivered with 2–3 hook variations",
-      { strong: "8–12 ready-to-post pieces", rest: ", plus a clip library" },
+      "5 vertical videos (15–30s)",
+      "A clip library for stories and quick posts",
       "One round of revisions per video",
     ],
   },
   {
     id: "core",
     name: "Core",
-    monthly: 1800,
+    monthly: 1799,
     features: [
       "Full-day shoot",
-      "8 vertical videos (15–30s)",
-      "Each delivered with 2–3 hook variations",
-      { strong: "16–24 ready-to-post pieces", rest: ", plus a clip library" },
+      "10 vertical videos (15–30s)",
+      "A clip library for stories and quick posts",
       "One round of revisions per video",
     ],
     popular: true,
@@ -53,11 +51,11 @@ export const plans: Plan[] = [
   {
     id: "signature",
     name: "Signature",
-    monthly: 3000,
+    monthly: 2900,
     features: [
       "Two shoot days",
-      "8 vertical videos (15–30s), each with 2–3 hook variations",
-      { strong: "16–24 ready-to-post pieces", rest: ", plus a clip library" },
+      "12 vertical videos (15–30s)",
+      "A clip library for stories and quick posts",
       "A polished 30–60s hero spot every quarter",
       "One round of revisions per video",
     ],
@@ -69,12 +67,11 @@ export const planTerms = "Three-month minimum, then month to month. Billed month
 export const contentDay = {
   id: "content-day",
   name: "Content Day",
-  price: 1200,
+  price: 900,
   features: [
     "Half-day shoot",
     "4 vertical videos (15–30s)",
-    "Each delivered with 2–3 hook variations",
-    { strong: "8–12 ready-to-post pieces", rest: ", plus a clip library" },
+    "A clip library for stories and quick posts",
   ] as Feature[],
   note: "Credited toward your first month if you start a plan within 30 days.",
 };
@@ -91,7 +88,6 @@ export const included = [
   "Color",
   "Sound",
   "Captions",
-  "Multiple hook variations per video, for testing what performs",
   "A clip library of raw footage and b-roll for stories and quick posts",
   "Files sized for each platform",
   "Usage rights for organic and paid social",
@@ -107,7 +103,7 @@ export const notIncluded = [
 export const contentSteps = [
   { num: "01", title: "Plan", desc: "We get to know your brand’s voice, look at what’s trending in your space, and map out a month of fun, engaging videos that will connect you with your audience." },
   { num: "02", title: "Shoot", desc: "One batched shoot day captures everything, so your team gives up a few hours and can get back to work while we handle the edit." },
-  { num: "03", title: "Deliver", desc: "Edited vertical videos with multiple hooks, ready to post or test as ads, plus a library of clips for stories and quick posts." },
+  { num: "03", title: "Deliver", desc: "Edited vertical videos for posting or running as ads, plus a library of clips for stories and quick posts." },
 ];
 
 export const contentFaqs = [

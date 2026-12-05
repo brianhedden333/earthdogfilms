@@ -19,7 +19,6 @@ import {
   contentPage,
   contentSteps,
   featureKey,
-  featuredIntro,
   featuredWork,
   formatPrice,
   included,
@@ -184,18 +183,18 @@ const Content = () => {
       <Breadcrumbs />
 
       <main>
-        {/* 1. Hero */}
+        {/* 1. Hero, with the sample reels */}
         <section className="px-[6vw] pb-[88px] pt-16 min-[761px]:pb-[120px] min-[761px]:pt-[104px]">
           <div className={`load-fade mb-6 text-brand-text ${eyebrow} [--load-delay:0s]`}>Monthly content plans</div>
           <h1 className="m-0 max-w-[1100px] font-display text-[clamp(52px,7.4vw,120px)] font-normal leading-[0.95] tracking-[-0.02em]">
             <span className="load-line">
               <span className="load-up">
-                Scroll-stopping video,<br /> <em className="text-brand">every month.</em>
+                High-quality reels for <em className="text-brand">maximum engagement.</em>
               </span>
             </span>
           </h1>
           <p className="load-fade m-0 mt-8 max-w-[640px] text-xl leading-[1.55] text-ink-3">
-            One shoot day. A month of polished short-form video for your brand — directed by a filmmaker.
+            Maximize efficiency with monthly polished short-form video for your brand — directed by a filmmaker.
           </p>
           <div className="load-fade mt-10 flex flex-wrap items-center gap-x-8 gap-y-4 [--load-delay:0.55s]">
             <BookLink className={primaryButton}>{contentPage.cta}</BookLink>
@@ -203,16 +202,12 @@ const Content = () => {
               See pricing ↓
             </a>
           </div>
-        </section>
 
-        {/* 2. Featured work */}
-        <section aria-labelledby="work-heading" className={cn(sectionClass, "pt-0 min-[761px]:pt-0")}>
-          <div className="border-t border-line pt-[72px] min-[761px]:pt-[96px]">
-            <SectionHeading kicker="Featured work" title="High-quality reels for maximum engagement." id="work-heading" />
-            <Reveal delay={120}>
-              <p className="m-0 mt-6 max-w-[640px] text-lg leading-[1.6] text-ink-3">{featuredIntro}</p>
+          <div className="mt-16 min-[761px]:mt-20">
+            <Reveal>
+              <h2 className={`m-0 text-brand-text ${eyebrow}`}>Recent Samples</h2>
             </Reveal>
-            <div className="mt-12 grid grid-cols-[repeat(auto-fill,minmax(min(280px,100%),1fr))] gap-x-8 gap-y-14">
+            <div className="mt-8 grid grid-cols-[repeat(auto-fill,minmax(min(280px,100%),1fr))] gap-x-8 gap-y-14">
               {featuredWork.map((p, i) => (
                 <Reveal key={p.slug} delay={i * 90}>
                   <ProjectCard project={p} onPlay={setPlaying} imageWrapClassName="reveal-img" />
