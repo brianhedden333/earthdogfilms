@@ -151,9 +151,9 @@ export const featuredWork: Project[] = [
     format: "Social video",
     duration: "0:49",
     description: "Julie Gonzales’s campaign at Denver Pride 2026, cut vertical for social.",
-    alt: "Crowd at Denver Pride with the words Happy Pride in bright colors",
+    alt: "Julie Gonzales cheering at Denver Pride, holding a rainbow Julie Gonzales for U.S. Senate sign",
     vimeoId: "1205342921",
-    image: "gonzales-denver-pride-vertical",
+    image: "gonzales-denver-pride-julie-vertical",
     vertical: true,
   },
   {
