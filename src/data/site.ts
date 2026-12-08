@@ -76,12 +76,12 @@ export interface Project {
 const allProjects: Project[] = [
   {
     slug: "social-media-content",
-    image: "social-media-content-vitality-maestro",
+    image: "social-media-content-samples",
     title: "Social Media Content",
     category: "Brand Film",
     format: "Monthly plans",
     description: "Polished short-form vertical videos for brands, made monthly. See recent samples and plans.",
-    alt: "Three stills of Michael from Vitality Maestro: drinking celery juice, slicing papaya, and opening a coffee maker",
+    alt: "Three stills from our social videos: Michael drinking celery juice, Julie Gonzales cheering at Denver Pride, and a young boy in a Vote Yes on 1A ad",
     pageUrl: "/content",
   },
   {
