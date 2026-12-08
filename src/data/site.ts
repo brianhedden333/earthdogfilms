@@ -501,8 +501,9 @@ export const testimonials = {
 };
 
 export const clients = [
-  { src: "/lovable-uploads/client-logo-seligman.png", alt: "Seligman for Attorney General" },
-  { src: "/lovable-uploads/client-logo-gonzales.png", alt: "Julie Gonzales for Senate" },
+  { src: "/lovable-uploads/client-logo-seligman-for-ag.png", alt: "Seligman for Attorney General" },
+  // scale: optional size adjustment for logos that look small next to the others.
+  { src: "/lovable-uploads/client-logo-gonzales.png", alt: "Julie Gonzales for Senate", scale: 1.25 },
   { src: "/lovable-uploads/client-logo-7a.png", alt: "Vote Yes on 7A" },
   { src: "/lovable-uploads/client-logo-blind-cafe.png", alt: "The Blind Cafe" },
   { src: "/lovable-uploads/client-logo-center-sustainable-energy.png", alt: "Center for Sustainable Energy" },

@@ -22,6 +22,7 @@ const LogoGrid = ({ cellClassName = "h-[120px]", cellClass }: LogoGridProps) => 
           loading="lazy"
           decoding="async"
           className="h-14 w-full object-contain opacity-[0.82] brightness-0"
+          style={logo.scale ? { transform: `scale(${logo.scale})` } : undefined}
         />
       </div>
     ))}
