@@ -1,0 +1,55 @@
+/* Home page (IndexFlow.tsx): one continuous scroll instead of snapping sections.
+   IndexFlow.tsx sets --p (0 to 1) on every [data-scroll] element as it travels through the viewport.
+   All motion here is opt-in: with reduced motion everything simply shows in place. */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Hero headline slides up on load. */
+  .hf-line { display: block; overflow: hidden; padding-bottom: 0.06em; }
+  .hf-up { display: block; animation: hfLineUp 1s cubic-bezier(0.2, 0.7, 0.1, 1) var(--d, 0.1s) both; }
+  .hf-fade { animation: hfFade 0.9s ease var(--d, 0.8s) both; }
+
+  /* Hero video: starts as a framed card and opens to full-bleed as you scroll past the headline. */
+  .hf-hero-media {
+    clip-path: inset(0 calc(6vw * (1 - var(--hp, 0))) round calc(8px * (1 - var(--hp, 0))));
+  }
+  .hf-hero-media > .hf-hero-inner { transform: scale(calc(1.08 - 0.08 * var(--hp, 0))); }
+  .hf-hero-copy { opacity: calc(1 - var(--hp, 0) * 1.4); transform: translateY(calc(var(--hp, 0) * -40px)); }
+
+  /* Statement text: each word brightens in turn as the paragraph scrolls up the screen. */
+  .hf-words .w {
+    opacity: clamp(0.14, calc(var(--p, 0) * 2.6 * var(--n) - var(--i) - var(--n) * 0.35), 1);
+    transition: opacity 0.15s linear;
+  }
+
+  /* Big scroll-linked text band. */
+  .hf-band { transform: translateX(calc(-30% * var(--p, 0) + 5%)); }
+
+  /* Reel frame grows as it comes up the screen. */
+  .hf-grow { transform: scale(calc(0.86 + 0.14 * min(1, var(--p, 0) * 2.2))); }
+}
+
+/* Page background: a slightly warm white with a fine paper grain (an SVG noise tile). */
+.hf-page {
+  background-color: #F8F5EF;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.27 0 0 0 0 0.18 0 0 0 0.13 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* Section links (e.g. /#s-services) stop below the fixed header instead of under it. */
+.hf-page section[id] { scroll-margin-top: 84px; }
+
+/* Light surfaces that sit on the page pick up the same warmth. */
+.hf-page header { background-color: rgba(248, 245, 239, 0.86); }
+.hf-page .bg-paper-2 { background-color: #EFEADF; }
+.hf-page figure.bg-white { background-color: #FDFBF7; }
+
+/* Eased fades between the light page and the dark areas. They're transparent at the light end,
+   so the page's grain carries through without a seam. */
+.hf-fade-dark,
+.hf-fade-light {
+  --stops: rgba(26, 25, 23, 0) 0%, rgba(26, 25, 23, 0.05) 20%, rgba(26, 25, 23, 0.22) 42%,
+    rgba(26, 25, 23, 0.62) 68%, rgba(26, 25, 23, 0.93) 88%, #1A1917 100%;
+}
+.hf-fade-dark { background: linear-gradient(to bottom, var(--stops)); }
+.hf-fade-light { background: linear-gradient(to top, var(--stops)); }
+
+@keyframes hfLineUp { from { transform: translateY(105%); } to { transform: none; } }
+@keyframes hfFade { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }

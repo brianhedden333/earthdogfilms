@@ -6,13 +6,13 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useEffect } from "react";
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { HelmetProvider } from 'react-helmet-async';
-import Index from "./pages/Index";
 import Portfolio from "./pages/Portfolio";
 import Project from "./pages/Project";
 import About from "./pages/About";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import Content from "./pages/Content";
+import IndexFlow from "./pages/IndexFlow";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import BoulderVideoProduction from "./pages/BoulderVideoProduction";
@@ -38,7 +38,7 @@ const App = () => (
         <BrowserRouter>
           <ScrollToTop />
           <Routes>
-            <Route path="/" element={<Index />} />
+            <Route path="/" element={<IndexFlow />} />
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/portfolio/:slug" element={<Project />} />
             <Route path="/about" element={<About />} />
@@ -52,6 +52,8 @@ const App = () => (
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/content" element={<Content />} />
+            {/* Old preview address of the home page redesign. */}
+            <Route path="/home-v2" element={<Navigate to="/" replace />} />
             <Route path="/boulder-video-production" element={<BoulderVideoProduction />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
