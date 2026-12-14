@@ -20,8 +20,8 @@ export default {
 		},
 		extend: {
 			fontFamily: {
-				sans: ['Geist', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
-				display: ['"Instrument Serif"', 'Georgia', 'serif'],
+				sans: ['Archivo', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
+				display: ['Archivo', 'ui-sans-serif', 'system-ui', 'sans-serif'],
 			},
 			colors: {
 				brand: {

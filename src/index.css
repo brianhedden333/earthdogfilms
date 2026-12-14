@@ -307,3 +307,11 @@
     scale: 1;
   }
 }
+
+/* Headline type: Archivo at its condensed width, semibold, like a film poster or title card.
+   "html" raises specificity so this wins over the font-normal class many headings carry. */
+html .font-display {
+  font-stretch: 72%;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
