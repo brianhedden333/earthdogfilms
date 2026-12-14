@@ -15,7 +15,7 @@ const SEO = ({
   description = "Earth Dog Films creates powerful, emotionally resonant video content for mission-driven brands, educators, and changemakers. Story-first production company specializing in brand films, documentaries, and campaign videos.",
   canonical,
   type = "website",
-  image = "https://earthdogfilms.com/lovable-uploads/edf-logo-2025.png",
+  image = "https://earthdogfilms.com/og-earth-dog-films-reel.jpg",
   noindex = false,
   structuredData
 }: SEOProps) => {

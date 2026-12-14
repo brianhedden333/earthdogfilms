@@ -4,7 +4,7 @@ export const site = {
   name: "Earth Dog Films",
   location: "Boulder, Colorado",
   logo: "/img/logo-mark.webp",
-  reel: { vimeoId: "787378175", duration: "01:09", image: "reel" },
+  reel: { vimeoId: "787378175", duration: "01:09", image: "reel-title-wolf" },
   heroVimeoId: "336916761",
   formspreeEndpoint: "https://formspree.io/f/mqabykrl",
   social: {
@@ -105,10 +105,10 @@ const allProjects: Project[] = [
     description:
       "A 30-second spot for David Seligman’s campaign for Colorado Attorney General in the 2026 Democratic primary.",
     homeDescription: "A 30-second spot for David Seligman’s 2026 campaign for Colorado Attorney General.",
-    alt: "David Seligman in a campaign ad",
+    alt: "David Seligman on courthouse steps with the Seligman for Attorney General logo",
     vimeoId: "1202700031",
     thumbnail: "/lovable-uploads/seligman-thumb.jpg",
-    image: "seligman-for-ag",
+    image: "seligman-for-ag-steps",
     hasPage: true,
     latest: true,
     detail: {
