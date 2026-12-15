@@ -296,7 +296,7 @@ const IndexFlow = () => {
               <figcaption className="mt-[22px] text-[15px] text-ink-3">{featured.who}</figcaption>
             </Reveal>
           </figure>
-          <div className="mt-16 grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] gap-8 max-[760px]:mt-10">
+          <div className="mx-auto mt-16 grid max-w-[1080px] grid-cols-1 gap-8 md:grid-cols-2 max-[760px]:mt-10">
             {testimonials.cards.map((q, i) => (
               <Reveal key={q.who} delay={i * 120}>
                 <Testimonial {...q} className="h-full" />

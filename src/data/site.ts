@@ -486,6 +486,22 @@ export const testimonials = {
   },
   cards: [
     {
+      text: "Brian is super talented. He provided video support for my campaign, and he was creative, got stuff done fast, and really easy to work with.",
+      who: "David Seligman, Seligman for Attorney General",
+    },
+    {
+      text: "He has a quick turnaround time while maintaining high quality work. He is also very easy to work with, with an affable and engaging personality that helps navigating even the most stressful situations.",
+      who: "Jonathan Marcantoni",
+    },
+    {
+      text: "Brian was super easy to work with. Always prompt and clear communication, fun to work with at the event, and fast and professional delivery of the final video production.",
+      who: "Tez Steinberg",
+    },
+    {
+      text: "Brian is awesome to work with, great ideas, very efficient and works hard to make the project a success.",
+      who: "Kaycee Headrick, Brighter Start Boulder County",
+    },
+    {
       text: "I’ve known and worked with Brian for close to a decade, and I would highly recommend him for your next video project. He’s got a great creative vision and a knack for storytelling.",
       who: "Daniel Herman",
     },
