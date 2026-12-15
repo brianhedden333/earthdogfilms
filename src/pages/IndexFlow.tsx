@@ -75,6 +75,19 @@ const IndexFlow = () => {
     if (id) document.getElementById(id)?.scrollIntoView({ behavior: "instant" as ScrollBehavior });
   }, []);
 
+  // Once the page has scrolled, the header turns half see-through (styled by .is-scrolled in home-flow.css).
+  useEffect(() => {
+    const header = document.querySelector<HTMLElement>("header");
+    if (!header) return;
+    const sync = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
+    sync();
+    window.addEventListener("scroll", sync, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", sync);
+      header.classList.remove("is-scrolled");
+    };
+  }, []);
+
   // One scroll loop drives everything: --hp for the hero, --p on each [data-scroll] element
   // (0 as it enters the bottom of the screen, 1 as it leaves the top), and the header progress bar.
   useEffect(() => {
@@ -212,7 +225,7 @@ const IndexFlow = () => {
         {/* A line of what we make, sliding sideways with the scroll. */}
         <div data-scroll aria-hidden="true" className="overflow-hidden py-10">
           <div className="hf-band whitespace-nowrap font-display text-[clamp(56px,9vw,150px)] leading-none text-ink/[0.09]">
-            Documentary · Campaign films · Brand stories · Social content · Music & dance · Documentary · Campaign films
+            Documentary · Brand films · Social content · Music & dance · Documentary · Brand films
           </div>
         </div>
 

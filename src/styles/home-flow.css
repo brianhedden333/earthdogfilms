@@ -28,18 +28,28 @@
   .hf-grow { transform: scale(calc(0.86 + 0.14 * min(1, var(--p, 0) * 2.2))); }
 }
 
-/* Page background: a slightly warm white with a fine paper grain (an SVG noise tile). */
+/* Page background: a soft, nearly neutral warm white with a coarse, cement/sandpaper grain.
+   The grain is raw fractal noise (no color matrix), so its speckles carry their own faint color. */
 .hf-page {
-  background-color: #F8F5EF;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.27 0 0 0 0 0.18 0 0 0 0.13 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-color: #F7F3F0;
+  background-image: var(--hf-grain);
+  --hf-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 /* Section links (e.g. /#s-services) stop below the fixed header instead of under it. */
 .hf-page section[id] { scroll-margin-top: 84px; }
 
 /* Light surfaces that sit on the page pick up the same warmth. */
-.hf-page header { background-color: rgba(248, 245, 239, 0.86); }
-.hf-page .bg-paper-2 { background-color: #EFEADF; }
-.hf-page figure.bg-white { background-color: #FDFBF7; }
+/* The header gets the same texture: a flat, texture-free tint reads cooler than the page around it. */
+.hf-page header {
+  background-color: rgba(248, 243, 240, 0.9);
+  background-image: var(--hf-grain);
+  transition: background-color 0.3s ease;
+}
+/* Scrolled: half see-through, with the existing blur keeping the links readable over content.
+   The grain drops away so the page's own grain shows through instead of doubling up. */
+.hf-page header.is-scrolled { background-color: rgba(248, 243, 240, 0.5); background-image: none; }
+.hf-page .bg-paper-2 { background-color: #EFEAE6; }
+.hf-page figure.bg-white { background-color: #FDFBF9; }
 
 /* Eased fades between the light page and the dark areas. They're transparent at the light end,
    so the page's grain carries through without a seam. */
