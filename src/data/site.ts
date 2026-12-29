@@ -130,7 +130,7 @@ const allProjects: Project[] = [
     description:
       "A short explainer video about the services provided by the sustainability non-profit based in San Diego, California.",
     alt: "Still from the California Center for Sustainable Energy explainer",
-    vimeoId: "51964106",
+    vimeoId: "wyN3UizlTLXE7RtPbom5837xfD4I8OMv6vS561g1qMQ",
   },
   {
     slug: "gonzales-for-senate",
@@ -281,7 +281,7 @@ const allProjects: Project[] = [
     duration: "5:11",
     description: "The origin story of a youth sports safety non-profit based in San Diego, California.",
     alt: "Still from the Advocates for Injured Athletes film",
-    vimeoId: "28742880",
+    vimeoId: "IAj894F01o8ZfQmCVJFmKZl4vsgkr3mTAhlB5LUnLA2A",
   },
   {
     slug: "the-blind-cafe",
@@ -303,7 +303,7 @@ const allProjects: Project[] = [
     duration: "3:08",
     description: "The story of cask beer at a farm-to-table restaurant in San Diego, California.",
     alt: "Still from The Linkery’s Ethan and Steph",
-    vimeoId: "17943030",
+    vimeoId: "VrWaz62S9G01lGhmpBEbtqcn6CJWVTsndE00p4JAqDQkg",
   },
   {
     slug: "the-linkery-max",
@@ -315,7 +315,7 @@ const allProjects: Project[] = [
     description:
       "A chef’s passion for house-made everything at a farm-to-table restaurant in San Diego, California.",
     alt: "Still from The Linkery’s Max",
-    vimeoId: "17577920",
+    vimeoId: "fiIRmIbFc62rdqME57xYgiqhSxm6Y6Dp7MySmmRbO01k",
   },
   {
     slug: "the-linkery-ian",
@@ -327,7 +327,7 @@ const allProjects: Project[] = [
     description:
       "Hand-made bread and community connection at a farm-to-table restaurant in San Diego, California.",
     alt: "Still from The Linkery’s Ian",
-    vimeoId: "17988223",
+    vimeoId: "tq2mHMs9Le7vUcbFz700mesEx4s0102NRESPvnQhwPu01mM",
   },
   {
     slug: "the-great-monarch-migration",

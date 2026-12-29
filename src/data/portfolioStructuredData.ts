@@ -66,11 +66,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "California Center for Sustainable Energy",
       "description": "A short explainer video about the services provided by the sustainability non-profit based in San Diego, California.",
-      "thumbnailUrl": "https://vumbnail.com/51964106.jpg",
+      "thumbnailUrl": "https://image.mux.com/wyN3UizlTLXE7RtPbom5837xfD4I8OMv6vS561g1qMQ/thumbnail.jpg",
       "uploadDate": "2013-06-01",
       "duration": "PT1M32S",
-      "embedUrl": "https://player.vimeo.com/video/51964106",
-      "contentUrl": "https://vimeo.com/51964106"
+      "embedUrl": "https://player.mux.com/wyN3UizlTLXE7RtPbom5837xfD4I8OMv6vS561g1qMQ",
+      "contentUrl": "https://stream.mux.com/wyN3UizlTLXE7RtPbom5837xfD4I8OMv6vS561g1qMQ.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -136,11 +136,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "Advocates for Injured Athletes",
       "description": "The origin story of a youth sports safety non-profit based in San Diego, California.",
-      "thumbnailUrl": "https://vumbnail.com/28742880.jpg",
+      "thumbnailUrl": "https://image.mux.com/IAj894F01o8ZfQmCVJFmKZl4vsgkr3mTAhlB5LUnLA2A/thumbnail.jpg",
       "uploadDate": "2013-01-01",
       "duration": "PT5M11S",
-      "embedUrl": "https://player.vimeo.com/video/28742880",
-      "contentUrl": "https://vimeo.com/28742880"
+      "embedUrl": "https://player.mux.com/IAj894F01o8ZfQmCVJFmKZl4vsgkr3mTAhlB5LUnLA2A",
+      "contentUrl": "https://stream.mux.com/IAj894F01o8ZfQmCVJFmKZl4vsgkr3mTAhlB5LUnLA2A.m3u8"
     },
     {
       "@type": "VideoObject",
