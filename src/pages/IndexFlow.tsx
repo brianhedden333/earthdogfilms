@@ -15,6 +15,7 @@ import Reveal from "@/components/Reveal";
 import VideoLightbox from "@/components/VideoLightbox";
 import ProjectPlayer from "@/components/ProjectPlayer";
 import HeroVideo from "@/components/HeroVideo";
+import CloudsBackground from "@/components/CloudsBackground";
 import { site, latestProjects, processSteps, testimonials, Project } from "@/data/site";
 import { homeFaqStructuredData } from "@/data/homeFaq";
 
@@ -320,8 +321,9 @@ const IndexFlow = () => {
 
         {/* Contact: the page settles into the dark footer. */}
         <Fade to="dark" />
-        <section id="s-contact" className="bg-ink px-[6vw] text-paper">
-          <div className="flex flex-col items-center pb-28 pt-8 text-center max-[760px]:pb-[72px]">
+        <section id="s-contact" className="relative bg-ink px-[6vw] text-paper">
+          <CloudsBackground />
+          <div className="relative flex flex-col items-center pb-36 pt-24 text-center max-[760px]:pb-24 max-[760px]:pt-16">
             <Reveal>
               <img src={site.logo} alt="" width={84} height={84} className="h-[84px] w-[84px] object-contain" />
             </Reveal>
@@ -359,6 +361,7 @@ const IndexFlow = () => {
         onClose={() => setReelOpen(false)}
         vimeoId={site.reel.vimeoId}
         title="Earth Dog Films brand reel"
+        poster={`/img/${site.reel.image}-1600.jpg`}
       />
       <ProjectPlayer project={playing} onClose={() => setPlaying(null)} />
     </div>

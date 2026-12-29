@@ -26,21 +26,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "Seligman for AG Commercial",
       "description": "A 30-second advertisement for the David Seligman for Attorney General campaign in the 2026 Colorado Democratic Primary election.",
-      "thumbnailUrl": "https://vumbnail.com/1202700031.jpg",
+      "thumbnailUrl": "https://earthdogfilms.com/img/seligman-for-ag-steps-1600.jpg",
       "uploadDate": "2025-06-01",
       "duration": "PT30S",
-      "embedUrl": "https://player.vimeo.com/video/1202700031",
-      "contentUrl": "https://vimeo.com/1202700031"
-    },
-    {
-      "@type": "VideoObject",
-      "name": "Yes on 7A — Strong Start Bright Future Campaign",
-      "description": "A sample of testimonial videos made for Strong Start Bright Future's Yes on 7A campaign in Colorado's Roaring Fork Valley.",
-      "thumbnailUrl": "https://earthdogfilms.com/lovable-uploads/yes-on-1a-thumb.png",
-      "uploadDate": "2024-10-01",
-      "duration": "PT1M32S",
-      "embedUrl": "https://player.vimeo.com/video/1122992265?h=e830dc73f5",
-      "contentUrl": "https://vimeo.com/1122992265"
+      "embedUrl": "https://player.mux.com/orZvPJvc8h9qaqKvyfcEOI8qOgHNsqCNdilPeXtp01lo",
+      "contentUrl": "https://stream.mux.com/orZvPJvc8h9qaqKvyfcEOI8qOgHNsqCNdilPeXtp01lo.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -66,11 +56,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "Transformative Solutions — Business Coaching Promo",
       "description": "An extended promotional video explaining the approach and dynamic offerings of a Boulder-based business coaching company.",
-      "thumbnailUrl": "https://vumbnail.com/270209806.jpg",
+      "thumbnailUrl": "https://image.mux.com/J1CgVJrpcf1K02bofiInCE6EwAShtDpTmJFbRX8H4rgU/thumbnail.jpg",
       "uploadDate": "2018-04-01",
       "duration": "PT3M50S",
-      "embedUrl": "https://player.vimeo.com/video/270209806",
-      "contentUrl": "https://vimeo.com/270209806"
+      "embedUrl": "https://player.mux.com/J1CgVJrpcf1K02bofiInCE6EwAShtDpTmJFbRX8H4rgU",
+      "contentUrl": "https://stream.mux.com/J1CgVJrpcf1K02bofiInCE6EwAShtDpTmJFbRX8H4rgU.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -86,21 +76,21 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "VMIX Media — Video Distribution Explainer",
       "description": "An explainer video for a white-label video distribution startup based in Del Mar, California.",
-      "thumbnailUrl": "https://vumbnail.com/252373163.jpg",
+      "thumbnailUrl": "https://image.mux.com/YyWK9ettEEhUZj5T8mjP7YtKMP182GITvQPYoNgPKZc/thumbnail.jpg",
       "uploadDate": "2017-09-01",
       "duration": "PT1M50S",
-      "embedUrl": "https://player.vimeo.com/video/252373163",
-      "contentUrl": "https://vimeo.com/252373163"
+      "embedUrl": "https://player.mux.com/YyWK9ettEEhUZj5T8mjP7YtKMP182GITvQPYoNgPKZc",
+      "contentUrl": "https://stream.mux.com/YyWK9ettEEhUZj5T8mjP7YtKMP182GITvQPYoNgPKZc.m3u8"
     },
     {
       "@type": "VideoObject",
       "name": "The Patchwork School — Virtual Tour",
       "description": "A virtual tour for an innovative school based in Louisville, Colorado.",
-      "thumbnailUrl": "https://vumbnail.com/363362257.jpg",
+      "thumbnailUrl": "https://image.mux.com/rcDlb556tlAnCYnwCSIXbS01wolzzMHHuO0201VchhgVbQ/thumbnail.jpg",
       "uploadDate": "2019-10-01",
       "duration": "PT4M31S",
-      "embedUrl": "https://player.vimeo.com/video/363362257",
-      "contentUrl": "https://vimeo.com/363362257"
+      "embedUrl": "https://player.mux.com/rcDlb556tlAnCYnwCSIXbS01wolzzMHHuO0201VchhgVbQ",
+      "contentUrl": "https://stream.mux.com/rcDlb556tlAnCYnwCSIXbS01wolzzMHHuO0201VchhgVbQ.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -109,8 +99,8 @@ export const portfolioStructuredData = {
       "thumbnailUrl": "https://earthdogfilms.com/lovable-uploads/gonzales-thumb.jpg",
       "uploadDate": "2025-06-01",
       "duration": "PT49S",
-      "embedUrl": "https://player.vimeo.com/video/1205342921",
-      "contentUrl": "https://vimeo.com/1205342921"
+      "embedUrl": "https://player.mux.com/Y89iaVSgzLmENV016bNbkwZWi200c5BO5lOPo01iN6pfco",
+      "contentUrl": "https://stream.mux.com/Y89iaVSgzLmENV016bNbkwZWi200c5BO5lOPo01iN6pfco.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -136,11 +126,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "Elephant Collective — Musician Incubation Portrait",
       "description": "A portrait of a musician incubation program in Boulder, Colorado.",
-      "thumbnailUrl": "https://vumbnail.com/379624699.jpg",
+      "thumbnailUrl": "https://image.mux.com/MP5I017y4DkmErxDnp7Hpqbq02zOVHtgMAhEOoIcZ8EqM/thumbnail.jpg",
       "uploadDate": "2020-01-01",
       "duration": "PT5M28S",
-      "embedUrl": "https://player.vimeo.com/video/379624699",
-      "contentUrl": "https://vimeo.com/379624699"
+      "embedUrl": "https://player.mux.com/MP5I017y4DkmErxDnp7Hpqbq02zOVHtgMAhEOoIcZ8EqM",
+      "contentUrl": "https://stream.mux.com/MP5I017y4DkmErxDnp7Hpqbq02zOVHtgMAhEOoIcZ8EqM.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -156,11 +146,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "The Blind Cafe",
       "description": "A documentary about a unique dining experience in darkness.",
-      "thumbnailUrl": "https://vumbnail.com/363364357.jpg",
+      "thumbnailUrl": "https://image.mux.com/URJbjE72U00WNYoJR7BJMdP4XL01Do5fYE7LIySlPH828/thumbnail.jpg",
       "uploadDate": "2019-10-01",
       "duration": "PT1M56S",
-      "embedUrl": "https://player.vimeo.com/video/363364357",
-      "contentUrl": "https://vimeo.com/363364357"
+      "embedUrl": "https://player.mux.com/URJbjE72U00WNYoJR7BJMdP4XL01Do5fYE7LIySlPH828",
+      "contentUrl": "https://stream.mux.com/URJbjE72U00WNYoJR7BJMdP4XL01Do5fYE7LIySlPH828.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -186,21 +176,21 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "Polish Ambassador ft. Ayla Nereo (Wildlight) — Red Rocks Live",
       "description": "Live performance footage of Polish Ambassador featuring Ayla Nereo at Red Rocks.",
-      "thumbnailUrl": "https://vumbnail.com/336685007.jpg",
+      "thumbnailUrl": "https://image.mux.com/WzB00PUq6WV3ZK5rgh1gPv01l01mY2Yo9u00QdCwCRKovb00/thumbnail.jpg",
       "uploadDate": "2019-04-01",
       "duration": "PT1M",
-      "embedUrl": "https://player.vimeo.com/video/336685007",
-      "contentUrl": "https://vimeo.com/336685007"
+      "embedUrl": "https://player.mux.com/WzB00PUq6WV3ZK5rgh1gPv01l01mY2Yo9u00QdCwCRKovb00",
+      "contentUrl": "https://stream.mux.com/WzB00PUq6WV3ZK5rgh1gPv01l01mY2Yo9u00QdCwCRKovb00.m3u8"
     },
     {
       "@type": "VideoObject",
       "name": "Changing of the Light — Acroyoga Performance",
       "description": "A cinematic acroyoga performance capturing movement and connection.",
-      "thumbnailUrl": "https://vumbnail.com/625275624.jpg",
+      "thumbnailUrl": "https://image.mux.com/jRjQYEKKqikTJgAYH9dWm20102PLvUZbDcLzhFAQHl01gM/thumbnail.jpg",
       "uploadDate": "2021-09-01",
       "duration": "PT2M33S",
-      "embedUrl": "https://player.vimeo.com/video/625275624",
-      "contentUrl": "https://vimeo.com/625275624"
+      "embedUrl": "https://player.mux.com/jRjQYEKKqikTJgAYH9dWm20102PLvUZbDcLzhFAQHl01gM",
+      "contentUrl": "https://stream.mux.com/jRjQYEKKqikTJgAYH9dWm20102PLvUZbDcLzhFAQHl01gM.m3u8"
     },
     {
       "@type": "VideoObject",

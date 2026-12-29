@@ -1,6 +1,7 @@
 
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { X } from "lucide-react";
+import { isMuxId, muxEmbedUrl } from "@/data/site";
 
 interface VideoLightboxProps {
   isOpen: boolean;
@@ -9,14 +10,14 @@ interface VideoLightboxProps {
   youtubeId?: string;
   title: string;
   vertical?: boolean;
+  // Image (site path or URL) shown before playback: the same thumbnail the visitor clicked.
+  poster?: string;
 }
 
-const VideoLightbox = ({ isOpen, onClose, vimeoId, youtubeId, title, vertical = false }: VideoLightboxProps) => {
+const VideoLightbox = ({ isOpen, onClose, vimeoId, youtubeId, title, vertical = false, poster }: VideoLightboxProps) => {
   const getEmbedUrl = () => {
-    // Mux playback IDs are long and alphanumeric; Vimeo IDs are numeric ("id" or "id/hash").
-    if (vimeoId && !/^\d+(\/\w+)?$/.test(vimeoId)) {
-      return `https://player.mux.com/${vimeoId}?autoplay=true&accent-color=%23DC2626`;
-    }
+    // Opens on the website's thumbnail for this video when given; otherwise on its first frame.
+    if (vimeoId && isMuxId(vimeoId)) return muxEmbedUrl(vimeoId, { title, poster });
     if (vimeoId) {
       // Handle private/unlisted videos with hash (format: "videoId/hash")
       if (vimeoId.includes('/')) {

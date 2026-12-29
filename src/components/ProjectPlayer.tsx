@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import VideoLightbox from "@/components/VideoLightbox";
-import { Project, SubVideo } from "@/data/site";
+import { Project, SubVideo, projectPoster } from "@/data/site";
 
 interface ProjectPlayerProps {
   // The project being played, or null when nothing is open.
@@ -68,6 +68,7 @@ const ProjectPlayer = ({ project, onClose }: ProjectPlayerProps) => {
         youtubeId={picked ? undefined : project?.youtubeId}
         title={picked?.title ?? project?.title ?? ""}
         vertical={!!picked || !!project?.vertical}
+        poster={picked ? picked.thumbnail : project ? projectPoster(project) : undefined}
       />
     </>
   );

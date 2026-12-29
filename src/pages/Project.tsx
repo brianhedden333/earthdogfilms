@@ -237,6 +237,7 @@ const Project = () => {
         vimeoId={subVideo?.vimeoId}
         title={subVideo?.title ?? ""}
         vertical
+        poster={subVideo?.thumbnail}
       />
     </div>
   );

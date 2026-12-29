@@ -7,7 +7,7 @@ export const site = {
   reel: { vimeoId: "GCOQlBu7TDQ2SNhZbIINm6nEZcvo1D6YPxftD2oDYkQ", duration: "01:09", image: "reel-title-wolf" },
   heroVimeoId: "336916761", // old Vimeo loop, now unavailable; only the retired Index.tsx still reads it
   // ?v= busts Cloudflare's cache of an earlier 404; bump it if the file is replaced.
-  heroVideo: "/video/edf-hero-clouds-1080.mp4?v=2",
+  heroVideo: "/video/edf-hero-montage-1080.mp4?v=1",
   formspreeEndpoint: "https://formspree.io/f/mqabykrl",
   social: {
     instagram: "https://www.instagram.com/earthdogfilms/",
@@ -109,7 +109,7 @@ const allProjects: Project[] = [
       "A 30-second spot for David Seligman’s campaign for Colorado Attorney General in the 2026 Democratic primary.",
     homeDescription: "A 30-second spot for David Seligman’s 2026 campaign for Colorado Attorney General.",
     alt: "David Seligman on courthouse steps with the Seligman for Attorney General logo",
-    vimeoId: "1202700031",
+    vimeoId: "orZvPJvc8h9qaqKvyfcEOI8qOgHNsqCNdilPeXtp01lo",
     thumbnail: "/lovable-uploads/seligman-thumb.jpg",
     image: "seligman-for-ag-steps",
     hasPage: true,
@@ -140,13 +140,13 @@ const allProjects: Project[] = [
     description: "Short, vertical, documentary-style promotional videos made for organic social media impact.",
     homeDescription: "Short, vertical, documentary-style videos made for organic social impact.",
     alt: "Julie Gonzales supporters marching with campaign signs",
-    vimeoId: "1205342921",
+    vimeoId: "Y89iaVSgzLmENV016bNbkwZWi200c5BO5lOPo01iN6pfco",
     thumbnail: "/lovable-uploads/gonzales-thumb.jpg",
     image: "gonzales-for-senate",
     subVideos: [
-      { vimeoId: "1209622639", title: "Gonzales for Senate - Vol. 3", duration: "0:34", thumbnail: "/img/gonzales-sub3.webp" },
-      { vimeoId: "1205342921", title: "Gonzales for Senate - Vol. 1", duration: "0:49", thumbnail: "/img/gonzales-sub1.webp" },
-      { vimeoId: "1203265891", title: "Gonzales for Senate - Vol. 2", duration: "0:30", thumbnail: "/img/gonzales-sub2.webp" },
+      { vimeoId: "iQ8i02gN400sSD0276bF4YN7B3oZxa8ruUFuD5qjD3Q5hQ", title: "Gonzales for Senate - Vol. 3", duration: "0:34", thumbnail: "/img/gonzales-sub3.webp" },
+      { vimeoId: "Y89iaVSgzLmENV016bNbkwZWi200c5BO5lOPo01iN6pfco", title: "Gonzales for Senate - Vol. 1", duration: "0:49", thumbnail: "/img/gonzales-sub1.webp" },
+      { vimeoId: "bXR02NXqsh4VaNU1QytelwB233W49Dqm8C74g7Jj00J4U", title: "Gonzales for Senate - Vol. 2", duration: "0:30", thumbnail: "/img/gonzales-sub2.webp" },
     ],
     hasPage: true,
   },
@@ -214,7 +214,7 @@ const allProjects: Project[] = [
     description:
       "An extended promotional video explaining the approach and dynamic offerings of a Boulder-based business coaching company.",
     alt: "Still from the Transformative Solutions promotional video",
-    vimeoId: "270209806",
+    vimeoId: "J1CgVJrpcf1K02bofiInCE6EwAShtDpTmJFbRX8H4rgU",
   },
   {
     slug: "vmix-media",
@@ -225,7 +225,7 @@ const allProjects: Project[] = [
     duration: "1:50",
     description: "An explainer video for a white-label video distribution startup based in Del Mar, California.",
     alt: "Still from the VMIX Media explainer",
-    vimeoId: "252373163",
+    vimeoId: "YyWK9ettEEhUZj5T8mjP7YtKMP182GITvQPYoNgPKZc",
   },
   {
     slug: "the-patchwork-school",
@@ -236,7 +236,7 @@ const allProjects: Project[] = [
     duration: "4:31",
     description: "A virtual tour for an innovative school based in Louisville, Colorado.",
     alt: "Still from The Patchwork School virtual tour",
-    vimeoId: "363362257",
+    vimeoId: "rcDlb556tlAnCYnwCSIXbS01wolzzMHHuO0201VchhgVbQ",
   },
   {
     slug: "towards-animism",
@@ -270,7 +270,7 @@ const allProjects: Project[] = [
     duration: "5:28",
     description: "A portrait of a musician incubation program in Boulder, Colorado.",
     alt: "Still from the Elephant Collective film",
-    vimeoId: "379624699",
+    vimeoId: "MP5I017y4DkmErxDnp7Hpqbq02zOVHtgMAhEOoIcZ8EqM",
   },
   {
     slug: "advocates-for-injured-athletes",
@@ -292,7 +292,7 @@ const allProjects: Project[] = [
     duration: "1:56",
     description: "A unique dining experience in darkness.",
     alt: "Still from The Blind Cafe film",
-    vimeoId: "363364357",
+    vimeoId: "URJbjE72U00WNYoJR7BJMdP4XL01Do5fYE7LIySlPH828",
   },
   {
     slug: "the-linkery-ethan-and-steph",
@@ -360,7 +360,7 @@ const allProjects: Project[] = [
     duration: "1:00",
     description: "Live performance footage of Polish Ambassador featuring Ayla Nereo at Red Rocks.",
     alt: "The Polish Ambassador and Ayla Nereo on stage at Red Rocks",
-    vimeoId: "336685007",
+    vimeoId: "WzB00PUq6WV3ZK5rgh1gPv01l01mY2Yo9u00QdCwCRKovb00",
   },
   {
     slug: "changing-of-the-light",
@@ -372,7 +372,7 @@ const allProjects: Project[] = [
     duration: "2:33",
     description: "A beautiful acroyoga performance capturing movement and connection.",
     alt: "Acroyoga performers in Changing of the Light",
-    vimeoId: "625275624",
+    vimeoId: "jRjQYEKKqikTJgAYH9dWm20102PLvUZbDcLzhFAQHl01gM",
   },
   {
     slug: "jeacey-adams-hooping",
@@ -392,14 +392,32 @@ export const projects = allProjects.filter((p) => !p.hidden);
 
 export const projectMeta = (p: Project) => (p.duration ? `${p.format} · ${p.duration}` : p.format);
 
+// Vimeo ids are numeric ("id" or "id/hash"); anything else in `vimeoId` is a Mux playback ID.
+export const isMuxId = (id?: string) => !!id && !/^\d+(\/\w+)?$/.test(id);
+
 export const projectThumbnail = (p: Pick<Project, "thumbnail" | "vimeoId" | "youtubeId">) => {
   if (p.thumbnail) return p.thumbnail;
+  if (isMuxId(p.vimeoId)) return `https://image.mux.com/${p.vimeoId}/thumbnail.jpg?time=0`;
   if (p.vimeoId) return `https://vumbnail.com/${p.vimeoId.split("/")[0]}.jpg`;
   if (p.youtubeId) return `https://img.youtube.com/vi/${p.youtubeId}/maxresdefault.jpg`;
   return undefined;
 };
 
+// The image a project's card shows, used as the player's poster so the video opens on the same picture.
+export const projectPoster = (p: Pick<Project, "image" | "thumbnail" | "vimeoId" | "youtubeId">) =>
+  p.image ? `/img/${p.image}-1600.jpg` : projectThumbnail(p);
+
+// Mux's hosted player in our brand red, opening on `poster` (site path or URL) when given.
+export const muxEmbedUrl = (playbackId: string, opts: { title?: string; poster?: string } = {}) => {
+  const q = new URLSearchParams({ autoplay: "true", "accent-color": "#DC2626" });
+  if (opts.poster) q.set("poster", new URL(opts.poster, window.location.origin).href);
+  else q.set("poster-time", "0");
+  if (opts.title) q.set("metadata-video-title", opts.title); // names the video in Mux Data's view stats
+  return `https://player.mux.com/${playbackId}?${q}`;
+};
+
 export const videoEmbedUrl = (v: { vimeoId?: string; youtubeId?: string }) => {
+  if (isMuxId(v.vimeoId)) return muxEmbedUrl(v.vimeoId as string);
   if (v.vimeoId) {
     // Unlisted Vimeo videos are stored as "id/hash".
     const [id, hash] = v.vimeoId.split("/");
