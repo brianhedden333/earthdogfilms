@@ -6,7 +6,8 @@ export const site = {
   logo: "/img/logo-mark.webp",
   reel: { vimeoId: "GCOQlBu7TDQ2SNhZbIINm6nEZcvo1D6YPxftD2oDYkQ", duration: "01:09", image: "reel-title-wolf" },
   heroVimeoId: "336916761", // old Vimeo loop, now unavailable; only the retired Index.tsx still reads it
-  heroVideo: "/video/edf-hero-clouds-1080.mp4",
+  // ?v= busts Cloudflare's cache of an earlier 404; bump it if the file is replaced.
+  heroVideo: "/video/edf-hero-clouds-1080.mp4?v=2",
   formspreeEndpoint: "https://formspree.io/f/mqabykrl",
   social: {
     instagram: "https://www.instagram.com/earthdogfilms/",
