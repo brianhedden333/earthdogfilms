@@ -71,6 +71,18 @@ const ProjectCard = ({ project, variant = "portfolio", className, imageWrapClass
         </>,
       )}
 
+      {!home && project.externalUrl && project.externalLabel && (
+        <a
+          href={project.externalUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 inline-flex min-h-[44px] items-center gap-2 rounded-full bg-brand px-6 py-3 text-[15px] font-medium text-white transition-colors hover:bg-brand-text"
+        >
+          {project.externalLabel}
+          <span aria-hidden="true">↗</span>
+        </a>
+      )}
+
       {(!home || showCaseStudy) && (
         <div className={cn("flex items-center gap-4 text-xs uppercase tracking-[0.12em]", home ? "mt-2" : "mt-3.5")}>
           {!home && <span className="text-brand-text">{project.category}</span>}

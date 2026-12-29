@@ -57,13 +57,6 @@ const Words = ({ text, emphasis }: { text: string; emphasis?: string }) => {
   );
 };
 
-// A soft fade between the light page and a dark area, so there's no hard section edge.
-const Fade = ({ to }: { to: "dark" | "light" }) => (
-  <div
-    aria-hidden="true"
-    className={`h-[28vh] ${to === "dark" ? "hf-fade-dark" : "hf-fade-light"}`}
-  />
-);
 
 const IndexFlow = () => {
   const [reelOpen, setReelOpen] = useState(false);
@@ -320,10 +313,10 @@ const IndexFlow = () => {
         </section>
 
         {/* Contact: the page settles into the dark footer. */}
-        <Fade to="dark" />
-        <section id="s-contact" className="relative bg-ink px-[6vw] text-paper">
+        {/* No dark band above: the light page itself fades into the cloud video (see CloudsBackground). */}
+        <section id="s-contact" className="relative px-[6vw] text-paper">
           <CloudsBackground />
-          <div className="relative flex flex-col items-center pb-36 pt-24 text-center max-[760px]:pb-24 max-[760px]:pt-16">
+          <div className="relative flex flex-col items-center pb-36 pt-[38vh] text-center max-[760px]:pb-24 max-[760px]:pt-[30vh]">
             <Reveal>
               <img src={site.logo} alt="" width={84} height={84} className="h-[84px] w-[84px] object-contain" />
             </Reveal>

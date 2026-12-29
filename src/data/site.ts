@@ -55,6 +55,8 @@ export interface Project {
   // Portrait (9:16) video: tall card and a tall player.
   vertical?: boolean;
   externalUrl?: string;
+  // With externalUrl: shows a button with this text under the card on the Portfolio page.
+  externalLabel?: string;
   // A page on this site to open from the card (e.g. "/content") instead of playing a video.
   pageUrl?: string;
   // Projects with a detail page at /portfolio/:slug. Others open in the lightbox.
@@ -175,7 +177,8 @@ const allProjects: Project[] = [
     description: "An award-winning investigative documentary about the oil and gas industry in Colorado.",
     alt: "Still from the Fracking the System trailer",
     youtubeId: "T-azhfhG0H0",
-    externalUrl: "https://www.frackingthesystem.com",
+    externalUrl: "https://www.frackingthesystem.com/",
+    externalLabel: "Watch the full film",
     hasPage: true,
   },
   {
@@ -202,7 +205,7 @@ const allProjects: Project[] = [
     duration: "0:39",
     description: "A web commercial for a family-oriented mobile app founded in Boulder, Colorado.",
     alt: "Still from the QuoteThat web commercial",
-    vimeoId: "251723265",
+    vimeoId: "NMCrQYKuxsNLLGNYZOpl29497kSyGjGVRXWWTTShgoA",
   },
   {
     slug: "transformative-solutions",
@@ -225,7 +228,7 @@ const allProjects: Project[] = [
     duration: "1:50",
     description: "An explainer video for a white-label video distribution startup based in Del Mar, California.",
     alt: "Still from the VMIX Media explainer",
-    vimeoId: "YyWK9ettEEhUZj5T8mjP7YtKMP182GITvQPYoNgPKZc",
+    vimeoId: "YumWypIQt1FJ5GlIXguYQFyVGhgCXPo9q01qALUeMEZo",
   },
   {
     slug: "the-patchwork-school",
@@ -338,7 +341,7 @@ const allProjects: Project[] = [
     duration: "5:47",
     description: "Official music video celebrating the wonder of the monarch butterfly migration.",
     alt: "Still from The Great Monarch Migration music video",
-    vimeoId: "270158301",
+    youtubeId: "rifROuVgc50",
   },
   {
     slug: "ayla-nereo-tightrope-walker",

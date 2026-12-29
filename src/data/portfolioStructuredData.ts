@@ -46,11 +46,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "QuoteThat — Mobile App Commercial",
       "description": "A web commercial for a family-oriented mobile app founded in Boulder, Colorado.",
-      "thumbnailUrl": "https://vumbnail.com/251723265.jpg",
+      "thumbnailUrl": "https://earthdogfilms.com/img/quotethat-1600.jpg",
       "uploadDate": "2017-09-01",
       "duration": "PT39S",
-      "embedUrl": "https://player.vimeo.com/video/251723265",
-      "contentUrl": "https://vimeo.com/251723265"
+      "embedUrl": "https://player.mux.com/NMCrQYKuxsNLLGNYZOpl29497kSyGjGVRXWWTTShgoA",
+      "contentUrl": "https://stream.mux.com/NMCrQYKuxsNLLGNYZOpl29497kSyGjGVRXWWTTShgoA.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -76,11 +76,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "VMIX Media — Video Distribution Explainer",
       "description": "An explainer video for a white-label video distribution startup based in Del Mar, California.",
-      "thumbnailUrl": "https://image.mux.com/YyWK9ettEEhUZj5T8mjP7YtKMP182GITvQPYoNgPKZc/thumbnail.jpg",
+      "thumbnailUrl": "https://image.mux.com/YumWypIQt1FJ5GlIXguYQFyVGhgCXPo9q01qALUeMEZo/thumbnail.jpg",
       "uploadDate": "2017-09-01",
       "duration": "PT1M50S",
-      "embedUrl": "https://player.mux.com/YyWK9ettEEhUZj5T8mjP7YtKMP182GITvQPYoNgPKZc",
-      "contentUrl": "https://stream.mux.com/YyWK9ettEEhUZj5T8mjP7YtKMP182GITvQPYoNgPKZc.m3u8"
+      "embedUrl": "https://player.mux.com/YumWypIQt1FJ5GlIXguYQFyVGhgCXPo9q01qALUeMEZo",
+      "contentUrl": "https://stream.mux.com/YumWypIQt1FJ5GlIXguYQFyVGhgCXPo9q01qALUeMEZo.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -156,11 +156,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "Jeff and Paige — The Great Monarch Migration (Official Music Video)",
       "description": "Official music video celebrating the wonder of the monarch butterfly migration.",
-      "thumbnailUrl": "https://vumbnail.com/270158301.jpg",
+      "thumbnailUrl": "https://earthdogfilms.com/img/the-great-monarch-migration-1600.jpg",
       "uploadDate": "2018-04-01",
       "duration": "PT5M47S",
-      "embedUrl": "https://player.vimeo.com/video/270158301",
-      "contentUrl": "https://vimeo.com/270158301"
+      "embedUrl": "https://www.youtube.com/embed/rifROuVgc50",
+      "contentUrl": "https://www.youtube.com/watch?v=rifROuVgc50"
     },
     {
       "@type": "VideoObject",
