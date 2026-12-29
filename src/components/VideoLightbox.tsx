@@ -13,6 +13,10 @@ interface VideoLightboxProps {
 
 const VideoLightbox = ({ isOpen, onClose, vimeoId, youtubeId, title, vertical = false }: VideoLightboxProps) => {
   const getEmbedUrl = () => {
+    // Mux playback IDs are long and alphanumeric; Vimeo IDs are numeric ("id" or "id/hash").
+    if (vimeoId && !/^\d+(\/\w+)?$/.test(vimeoId)) {
+      return `https://player.mux.com/${vimeoId}?autoplay=true&accent-color=%23DC2626`;
+    }
     if (vimeoId) {
       // Handle private/unlisted videos with hash (format: "videoId/hash")
       if (vimeoId.includes('/')) {
@@ -43,7 +47,8 @@ const VideoLightbox = ({ isOpen, onClose, vimeoId, youtubeId, title, vertical = 
             <iframe
               src={getEmbedUrl()}
               className="w-full h-full"
-              allow="autoplay; fullscreen; picture-in-picture"
+              allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
+              allowFullScreen
               title={title}
             />
           </div>

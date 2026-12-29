@@ -9,8 +9,8 @@ export const portfolioStructuredData = {
       "thumbnailUrl": "https://earthdogfilms.com/img/brighter-start-yes-on-1a-1600.jpg",
       "uploadDate": "2026-10-11",
       "duration": "PT30S",
-      "embedUrl": "https://player.vimeo.com/video/1234822757",
-      "contentUrl": "https://vimeo.com/1234822757"
+      "embedUrl": "https://player.mux.com/BYp00vd4J4ixA602pzk5jRGxXHlJcdSuxcAXYEJL02fdAo",
+      "contentUrl": "https://stream.mux.com/BYp00vd4J4ixA602pzk5jRGxXHlJcdSuxcAXYEJL02fdAo.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -49,8 +49,8 @@ export const portfolioStructuredData = {
       "thumbnailUrl": "https://earthdogfilms.com/lovable-uploads/awaken-school-thumb.jpg",
       "uploadDate": "2024-11-01",
       "duration": "PT1M45S",
-      "embedUrl": "https://player.vimeo.com/video/1125623603",
-      "contentUrl": "https://vimeo.com/1125623603"
+      "embedUrl": "https://player.mux.com/TYqwe8d5eGkEI01QgRUkI4CsZEcqjgzNo1JTC3NHmS8Y",
+      "contentUrl": "https://stream.mux.com/TYqwe8d5eGkEI01QgRUkI4CsZEcqjgzNo1JTC3NHmS8Y.m3u8"
     },
     {
       "@type": "VideoObject",
@@ -176,11 +176,11 @@ export const portfolioStructuredData = {
       "@type": "VideoObject",
       "name": "Ayla Nereo — Tightrope Walker at Red Rocks Promo",
       "description": "Promotional video for Ayla Nereo's performance at Red Rocks Amphitheatre.",
-      "thumbnailUrl": "https://vumbnail.com/355230121.jpg",
+      "thumbnailUrl": "https://image.mux.com/KyG5b56cD8oNySQd7N9sOm19c4wybY027WFTXRdA012F00/thumbnail.jpg",
       "uploadDate": "2019-08-01",
       "duration": "PT1M",
-      "embedUrl": "https://player.vimeo.com/video/355230121",
-      "contentUrl": "https://vimeo.com/355230121"
+      "embedUrl": "https://player.mux.com/KyG5b56cD8oNySQd7N9sOm19c4wybY027WFTXRdA012F00",
+      "contentUrl": "https://stream.mux.com/KyG5b56cD8oNySQd7N9sOm19c4wybY027WFTXRdA012F00.m3u8"
     },
     {
       "@type": "VideoObject",

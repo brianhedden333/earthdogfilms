@@ -4,8 +4,9 @@ export const site = {
   name: "Earth Dog Films",
   location: "Boulder, Colorado",
   logo: "/img/logo-mark.webp",
-  reel: { vimeoId: "787378175", duration: "01:09", image: "reel-title-wolf" },
-  heroVimeoId: "336916761",
+  reel: { vimeoId: "GCOQlBu7TDQ2SNhZbIINm6nEZcvo1D6YPxftD2oDYkQ", duration: "01:09", image: "reel-title-wolf" },
+  heroVimeoId: "336916761", // old Vimeo loop, now unavailable; only the retired Index.tsx still reads it
+  heroVideo: "/video/edf-hero-clouds-1080.mp4",
   formspreeEndpoint: "https://formspree.io/f/mqabykrl",
   social: {
     instagram: "https://www.instagram.com/earthdogfilms/",
@@ -43,7 +44,8 @@ export interface Project {
   duration?: string;
   description: string;
   alt: string;
-  vimeoId?: string; // "id" or "id/hash" for unlisted videos
+  // A Mux playback ID, or a Vimeo id ("id" or "id/hash" for unlisted videos). The player tells them apart.
+  vimeoId?: string;
   youtubeId?: string;
   thumbnail?: string;
   // Base name of locally optimised stills: /img/<image>-{800,1600}.webp plus a -1600.jpg fallback.
@@ -93,7 +95,7 @@ const allProjects: Project[] = [
     duration: "0:30",
     description: "A testimonial-based commercial with real parents in support of ballot measure 1A.",
     alt: "A smiling young boy in a classroom, with a Vote Yes on 1A graphic",
-    vimeoId: "1234822757",
+    vimeoId: "BYp00vd4J4ixA602pzk5jRGxXHlJcdSuxcAXYEJL02fdAo",
     latest: true,
   },
   {
@@ -157,7 +159,7 @@ const allProjects: Project[] = [
       "A promotional film for the Spiritual and Successful workshop with Rachael Jayne Groover in Loveland, Colorado.",
     homeDescription: "A promotional film for the Spiritual and Successful workshop in Loveland, Colorado.",
     alt: "Speaker addressing a cheering workshop audience",
-    vimeoId: "1125623603",
+    vimeoId: "TYqwe8d5eGkEI01QgRUkI4CsZEcqjgzNo1JTC3NHmS8Y",
     thumbnail: "/lovable-uploads/awaken-school-thumb.jpg",
     image: "awaken-school",
     hasPage: true,
@@ -187,6 +189,8 @@ const allProjects: Project[] = [
     alt: "Testimonial from the Yes on 7A campaign",
     vimeoId: "1122992265/e830dc73f5",
     thumbnail: "/lovable-uploads/yes-on-1a-thumb.png",
+    // Hidden 2026-12-29: the Vimeo video stopped working and no 1:32 export has turned up to move to Mux yet.
+    hidden: true,
   },
   {
     slug: "quotethat",
@@ -344,7 +348,7 @@ const allProjects: Project[] = [
     duration: "1:00",
     description: "Promotional video for Ayla Nereo’s performance at Red Rocks Amphitheatre.",
     alt: "Ayla Nereo performing at Red Rocks",
-    vimeoId: "355230121",
+    vimeoId: "KyG5b56cD8oNySQd7N9sOm19c4wybY027WFTXRdA012F00",
   },
   {
     slug: "polish-ambassador-red-rocks",
