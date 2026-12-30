@@ -4,7 +4,7 @@ export const site = {
   name: "Earth Dog Films",
   location: "Boulder, Colorado",
   logo: "/img/logo-mark.webp",
-  reel: { vimeoId: "GCOQlBu7TDQ2SNhZbIINm6nEZcvo1D6YPxftD2oDYkQ", duration: "01:09", image: "reel-title-wolf" },
+  reel: { vimeoId: "L01XFpewxzMNEjBrkz7ipwXTac8fvG9mxdl00GU259g8o", duration: "01:12", image: "reel-title-wolf" },
   heroVimeoId: "336916761", // old Vimeo loop, now unavailable; only the retired Index.tsx still reads it
   // ?v= busts Cloudflare's cache of an earlier 404; bump it if the file is replaced.
   heroVideo: "/video/edf-hero-montage-1080.mp4?v=1",
